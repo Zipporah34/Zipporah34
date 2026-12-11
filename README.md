@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="https://4kwallpapers.com/images/walls/thumbs_3t/21293.jpg" alt="Welcome to my GitHub" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=E6EDF3&background=0D1117&center=true&vCenter=true&width=800&height=70&lines=Welcome+to+my+GitHub+%3C%2F%3E" alt="Welcome to my GitHub" />
+  <img src="background.gif" alt="Welcome to my GitHub" width="100%" />
 </p>
 
 <p align="center">
